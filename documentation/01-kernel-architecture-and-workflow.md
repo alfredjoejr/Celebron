@@ -96,9 +96,11 @@ Run Automated Kernel Self-Tests & Inspect Serial Logs
 
 ---
 
-## 5. Next Phases (Preview)
+## 5. Next Phases
 
-Once Milestone 1.6 is complete, Celebron moves into:
+Phase 1 is complete. **Phase 2 is in progress**; its initial filesystem format and
+block-device foundation are tracked in [02-phase-two-filesystem.md](./02-phase-two-filesystem.md).
+
 - **Phase 2:** Custom Copy-on-Write + Semantic File System Server.
 - **Phase 3:** Display Compositor, Input Stack, and Desktop Shell.
 - **Phase 4:** Networking Stack & Local AI Runtime ("Cognitive Core" + Intent Bus).
